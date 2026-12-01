@@ -1,0 +1,1 @@
+{"name":"campusbook","private":true,"workspaces":["backend","frontend"],"scripts":{"dev":"concurrently -k \"npm run dev -w backend\" \"npm run dev -w frontend\"","seed":"npm run seed -w backend","build":"npm run build -w frontend","start":"npm run start -w backend","test":"npm run test -w backend"},"devDependencies":{"concurrently":"^9.1.2"}}
